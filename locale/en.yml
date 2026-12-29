@@ -1,0 +1,51 @@
+huseyinfiliz-sticky-title:
+  # Admin settings
+  admin:
+    settings:
+      tabs:
+        display: Display
+        integrations: Integrations
+
+      # Desktop settings
+      web_section_title: Desktop Panel
+      web_section_description: Control the sticky discussion title panel displayed above the scrubber on desktop.
+      web_scrubber_title_label: Show Title Above Scrubber
+      web_scrubber_title_help: Displays the discussion title above the scrubber on desktop
+
+      # Tag Style settings
+      tag_color_style_label: Tag Color Style
+      tag_color_style_help: Choose how tag colors are displayed in the sidebar panel
+      tag_color_style_options:
+        background: Background Color (Default)
+        text: Text Color Only
+        border: Border Color Only
+
+      # Mobile settings
+      mobile_section_title: Mobile Header
+      mobile_section_description: Choose whether and when the discussion title appears in the mobile header while scrolling.
+      mobile_header_enabled_label: Show Discussion Title in Mobile Header
+      mobile_header_enabled_help: Enable to replace the scrubber toggle label with the discussion title on mobile while scrolling
+      mobile_scroll_label: Mobile Title Scroll Trigger
+      mobile_scroll_help: Choose when to reveal the discussion title in the mobile header
+      mobile_scroll_options:
+        always: Always Show
+        scroll_down: Show When Scrolling Down
+        scroll_up: Show When Scrolling Up
+
+      # Scrubber settings
+      scrubber_section_title: Scrubber
+      scrubber_section_description: Replace the "Original Post" label with the discussion title inside the scrubber on selected device sizes.
+      scrubber_replace_mobile_label: Phones (up to 767px)
+      scrubber_replace_mobile_help: Show the discussion title instead of "Original Post" on phones
+      scrubber_replace_tablet_label: Tablets (768px – 991px)
+      scrubber_replace_tablet_help: Show the discussion title instead of "Original Post" on tablets
+      scrubber_replace_desktop_label: Desktops (992px and wider)
+      scrubber_replace_desktop_help: Show the discussion title instead of "Original Post" on desktops
+
+      # Third-party integrations
+      integrations_section_title: Third-Party Integrations
+      integrations_section_description: Mirror page and article titles into the mobile header when supported extensions are active.
+      fof_pages_header_label: Show Page Title in Mobile Header
+      fof_pages_header_help: Displays the page title in mobile header when viewing FoF Pages
+      blog_header_label: Show Blog Title in Mobile Header
+      blog_header_help: Displays the blog article title in mobile header when viewing blog posts
